@@ -1,0 +1,73 @@
+/* ==========================================================================
+   BASE RESET, COZY BACKGROUND & GLOBAL ANIMATIONS
+   ========================================================================== */
+
+@import './variables.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--lofi-bg);
+  background-image: radial-gradient(var(--lofi-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--lofi-text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 2.5rem;
+}
+
+::selection {
+  background-color: rgba(229, 178, 122, 0.3);
+  color: var(--lofi-text);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* ==========================================================================
+   CUSTOM COZY SCROLLBAR
+   ========================================================================== */
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--lofi-border);
+  border-radius: var(--radius-pill);
+}
+
+/* ==========================================================================
+   GLOBAL KEYFRAMES (PULSE, SPIN, JIGGLE)
+   ========================================================================== */
+
+@keyframes pulseSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes widgetJiggle {
+  0% { transform: rotate(-0.45deg); }
+  50% { transform: rotate(0.45deg); }
+  100% { transform: rotate(-0.45deg); }
+}

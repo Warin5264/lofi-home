@@ -1,0 +1,40 @@
+/* ==========================================================================
+   LOFI.HOME DESIGN TOKENS (COLOR PALETTE, TYPOGRAPHY & SPACING)
+   ========================================================================== */
+
+:root {
+  /* Lofi Color Palette */
+  --lofi-bg: #181615;
+  --lofi-dot: #2e2926;
+  --lofi-card: #221f1d;
+  --lofi-card-glass: rgba(34, 31, 29, 0.9);
+  --lofi-elevated: #2b2724;
+  --lofi-drag-over: #292522;
+  --lofi-border: #38322e;
+
+  /* Text Colors */
+  --lofi-text: #ede6de;
+  --lofi-muted: #9c9288;
+
+  /* Accent Colors */
+  --lofi-sage: #94b49f;
+  --lofi-amber: #e5b27a;
+  --lofi-rose: #d98a7c;
+  --lofi-lavender: #b4a7d6;
+  --lofi-spotify: #6ec28b;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Border Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+}
