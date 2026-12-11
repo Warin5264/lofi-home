@@ -1,0 +1,197 @@
+/* ====================================== */
+/* =========Code ส่วนของ Wrapper & Top Toolbar =============== */
+/* ====================================== */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.filterGroup {
+  display: flex;
+  gap: 0.22rem;
+  padding: 0.18rem;
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  border-radius: var(--radius-md);
+}
+
+.filterBtn {
+  padding: 0.2rem 0.6rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--lofi-muted);
+  cursor: pointer;
+}
+
+.filterBtnActive {
+  background-color: var(--lofi-elevated);
+  color: var(--lofi-amber);
+}
+
+.scanBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-md);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--lofi-text);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.scanBtn:hover {
+  background-color: var(--lofi-elevated);
+}
+
+.spinningIcon {
+  animation: spinIcon 0.9s linear infinite;
+}
+
+@keyframes spinIcon {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Host Table & Copy Chips =============== */
+/* ====================================== */
+.tableScroll {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+}
+
+.hostTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-align: left;
+}
+
+.hostTable th {
+  padding: 0.5rem 0.65rem;
+  color: var(--lofi-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--lofi-border);
+  white-space: nowrap;
+}
+
+.hostTable td {
+  padding: 0.48rem 0.65rem;
+  border-bottom: 1px solid rgba(56, 50, 46, 0.45);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.hostTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.rowBlocked {
+  opacity: 0.48;
+}
+
+.hostCell {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--lofi-text);
+}
+
+.copyGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+}
+
+.copyChip,
+.macChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: var(--font-mono);
+  cursor: pointer;
+}
+
+.copyChip {
+  font-size: 0.7rem;
+  color: var(--lofi-text);
+}
+
+.copyChip:hover,
+.macChip:hover {
+  color: var(--lofi-amber);
+}
+
+.macChip {
+  font-size: 0.62rem;
+  color: var(--lofi-muted);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Band Badges & Kick Action =============== */
+/* ====================================== */
+.bandBadge {
+  padding: 0.14rem 0.45rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.64rem;
+}
+
+.band5g {
+  background-color: rgba(148, 180, 159, 0.14);
+  color: var(--lofi-sage);
+}
+
+.bandIot {
+  background-color: rgba(229, 178, 122, 0.14);
+  color: var(--lofi-amber);
+}
+
+.signalCell {
+  color: var(--lofi-muted);
+}
+
+.kickBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(217, 138, 124, 0.4);
+  background-color: rgba(217, 138, 124, 0.12);
+  color: var(--lofi-rose);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  cursor: pointer;
+}
+
+.unblockBtn {
+  border-color: rgba(148, 180, 159, 0.4);
+  background-color: rgba(148, 180, 159, 0.14);
+  color: var(--lofi-sage);
+}

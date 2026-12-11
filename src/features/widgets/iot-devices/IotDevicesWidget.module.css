@@ -1,0 +1,116 @@
+/* ====================================== */
+/* =========Code ส่วนของ Wrapper & Summary Row =============== */
+/* ====================================== */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+}
+
+.brokerTag {
+  color: var(--lofi-muted);
+}
+
+.activeCount {
+  color: var(--lofi-sage);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Entity Switch Grid & Cards =============== */
+/* ====================================== */
+.switchGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.entityBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.22rem;
+  padding: 0.6rem 0.7rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--lofi-border);
+  text-align: left;
+  cursor: pointer;
+  min-width: 0;
+  transition: all var(--transition-fast);
+}
+
+.entityIdle {
+  background-color: var(--lofi-bg);
+  color: var(--lofi-muted);
+}
+
+.entityIdle:hover {
+  background-color: var(--lofi-elevated);
+  color: var(--lofi-text);
+}
+
+.entityActive {
+  background-color: rgba(148, 180, 159, 0.12);
+  border-color: rgba(148, 180, 159, 0.38);
+  color: var(--lofi-text);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Icon, Dot & Labels =============== */
+/* ====================================== */
+.entityTop {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.15rem;
+}
+
+.iconWrap {
+  display: inline-flex;
+  color: var(--lofi-sage);
+}
+
+.entityIdle .iconWrap {
+  color: var(--lofi-muted);
+}
+
+.stateDot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background-color: var(--lofi-border);
+}
+
+.entityActive .stateDot {
+  background-color: var(--lofi-sage);
+  box-shadow: 0 0 8px rgba(148, 180, 159, 0.7);
+}
+
+.entityName {
+  width: 100%;
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.entityMeta {
+  width: 100%;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--lofi-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

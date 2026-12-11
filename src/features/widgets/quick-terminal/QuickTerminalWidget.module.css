@@ -1,0 +1,120 @@
+/* ====================================== */
+/* =========Code ส่วนของ Wrapper & Quick Command Chips =============== */
+/* ====================================== */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
+.quickRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.quickChip {
+  padding: 0.16rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--lofi-muted);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.quickChip:hover {
+  color: var(--lofi-amber);
+  border-color: rgba(229, 178, 122, 0.4);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Log Output Viewport & Tones =============== */
+/* ====================================== */
+.logViewport {
+  height: 155px;
+  overflow-y: auto;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-lg);
+  background-color: #141211;
+  border: 1px solid var(--lofi-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.26rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.logLine {
+  word-break: break-word;
+}
+
+.toneDefault {
+  color: var(--lofi-text);
+}
+
+.toneSage {
+  color: var(--lofi-sage);
+}
+
+.toneAmber {
+  color: var(--lofi-amber);
+}
+
+.toneRose {
+  color: var(--lofi-rose);
+}
+
+.toneLavender {
+  color: var(--lofi-lavender);
+}
+
+.toneSpotify {
+  color: var(--lofi-spotify);
+}
+
+.toneMuted {
+  color: var(--lofi-muted);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Prompt Input Form =============== */
+/* ====================================== */
+.promptForm {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.7rem;
+  border-radius: var(--radius-md);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+}
+
+.promptPrefix {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--lofi-sage);
+  flex-shrink: 0;
+}
+
+.promptInput {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--lofi-text);
+}
+
+.promptInput::placeholder {
+  color: rgba(156, 146, 136, 0.45);
+}

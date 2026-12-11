@@ -1,0 +1,171 @@
+/* ====================================== */
+/* =========Code ส่วนของ TclClimate Widget Styles =============== */
+/* ====================================== */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sensorLabel {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--lofi-muted);
+}
+
+.powerBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.powerOn {
+  background-color: rgba(148, 180, 159, 0.16);
+  border: 1px solid rgba(148, 180, 159, 0.35);
+  color: var(--lofi-sage);
+}
+
+.powerOff {
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  color: var(--lofi-muted);
+}
+
+.controlsBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  transition: opacity var(--transition-fast);
+}
+
+.controlsDisabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.dialBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  border-radius: var(--radius-lg);
+  padding: 0.65rem 0.85rem;
+}
+
+.targetHint {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--lofi-muted);
+}
+
+.tempDisplay {
+  font-family: var(--font-mono);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--lofi-text);
+  margin-top: 0.1rem;
+}
+
+.stepBtns {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.stepBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  background-color: var(--lofi-elevated);
+  border: 1px solid var(--lofi-border);
+  color: var(--lofi-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.stepBtn:hover {
+  background-color: var(--lofi-border);
+}
+
+.modeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.25rem;
+  padding: 0.25rem;
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  border-radius: var(--radius-lg);
+}
+
+.modeBtn {
+  padding: 0.32rem 0;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--lofi-muted);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.modeBtn:hover {
+  color: var(--lofi-text);
+}
+
+.modeBtnActive {
+  background-color: var(--lofi-elevated);
+  border-color: var(--lofi-border);
+  color: var(--lofi-sage);
+}
+
+.footerBar {
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--lofi-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+}
+
+.footerAction {
+  background: transparent;
+  border: none;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--lofi-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.footerAction:hover {
+  color: var(--lofi-text);
+}
+
+.fanHighlight {
+  color: var(--lofi-amber);
+}
+
+.sleepActive {
+  color: var(--lofi-lavender);
+  font-weight: 500;
+}

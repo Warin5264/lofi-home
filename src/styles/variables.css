@@ -1,40 +1,51 @@
-/* ==========================================================================
-   LOFI.HOME DESIGN TOKENS (COLOR PALETTE, TYPOGRAPHY & SPACING)
-   ========================================================================== */
-
+/* ====================================== */
+/* =========Code ส่วนของ Color Palette Tokens =============== */
+/* ====================================== */
 :root {
-  /* Lofi Color Palette */
   --lofi-bg: #181615;
   --lofi-dot: #2e2926;
   --lofi-card: #221f1d;
-  --lofi-card-glass: rgba(34, 31, 29, 0.9);
+  --lofi-card-glass: rgba(34, 31, 29, 0.92);
   --lofi-elevated: #2b2724;
-  --lofi-drag-over: #292522;
+  --lofi-drag-over: #2d2824;
   --lofi-border: #38322e;
-
-  /* Text Colors */
   --lofi-text: #ede6de;
   --lofi-muted: #9c9288;
-
-  /* Accent Colors */
   --lofi-sage: #94b49f;
   --lofi-amber: #e5b27a;
   --lofi-rose: #d98a7c;
   --lofi-lavender: #b4a7d6;
   --lofi-spotify: #6ec28b;
 
-  /* Typography */
+  /* ====================================== */
+  /* =========Code ส่วนของ Typography & Radius Tokens =============== */
+  /* ====================================== */
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
-
-  /* Border Radius */
   --radius-sm: 0.5rem;
   --radius-md: 0.75rem;
   --radius-lg: 1rem;
-  --radius-xl: 1.5rem;
+  --radius-xl: 1.25rem;
   --radius-pill: 9999px;
-
-  /* Transitions */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Scene Theme Overrides =============== */
+/* ====================================== */
+[data-scene='rainy'] {
+  --lofi-bg: #14171a;
+  --lofi-dot: #252c33;
+  --lofi-card: #1c2126;
+  --lofi-elevated: #242b31;
+  --lofi-border: #313a42;
+}
+
+[data-scene='sleep'] {
+  --lofi-bg: #121012;
+  --lofi-dot: #241f24;
+  --lofi-card: #1a171a;
+  --lofi-elevated: #231f24;
+  --lofi-border: #302a33;
 }

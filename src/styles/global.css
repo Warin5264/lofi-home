@@ -1,7 +1,6 @@
-/* ==========================================================================
-   BASE RESET, COZY BACKGROUND & GLOBAL ANIMATIONS
-   ========================================================================== */
-
+/* ====================================== */
+/* =========Code ส่วนของ Import & Base Reset =============== */
+/* ====================================== */
 @import './variables.css';
 
 *,
@@ -20,27 +19,22 @@ body {
   color: var(--lofi-text);
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
-  padding-bottom: 2.5rem;
-}
-
-::selection {
-  background-color: rgba(229, 178, 122, 0.3);
-  color: var(--lofi-text);
+  transition: background-color var(--transition-base);
 }
 
 button,
 input,
 textarea {
   font-family: inherit;
+  color: inherit;
 }
 
-/* ==========================================================================
-   CUSTOM COZY SCROLLBAR
-   ========================================================================== */
-
+/* ====================================== */
+/* =========Code ส่วนของ Custom Scrollbar =============== */
+/* ====================================== */
 ::-webkit-scrollbar {
-  width: 5px;
-  height: 5px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -52,22 +46,17 @@ textarea {
   border-radius: var(--radius-pill);
 }
 
-/* ==========================================================================
-   GLOBAL KEYFRAMES (PULSE, SPIN, JIGGLE)
-   ========================================================================== */
-
-@keyframes pulseSoft {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.4; }
-}
-
-@keyframes spinSlow {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
+/* ====================================== */
+/* =========Code ส่วนของ Global Keyframes =============== */
+/* ====================================== */
 @keyframes widgetJiggle {
-  0% { transform: rotate(-0.45deg); }
-  50% { transform: rotate(0.45deg); }
-  100% { transform: rotate(-0.45deg); }
+  0% {
+    transform: rotate(-0.4deg);
+  }
+  50% {
+    transform: rotate(0.4deg);
+  }
+  100% {
+    transform: rotate(-0.4deg);
+  }
 }

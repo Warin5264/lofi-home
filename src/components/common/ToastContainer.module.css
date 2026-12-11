@@ -1,0 +1,35 @@
+/* ====================================== */
+/* =========Code ส่วนของ Toast Viewport & Card Styles =============== */
+/* ====================================== */
+.toastViewport {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.toastItem {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-lg);
+  background-color: rgba(43, 39, 36, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--lofi-border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--lofi-text);
+}
+
+.toastDot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-pill);
+  background-color: var(--lofi-amber);
+}

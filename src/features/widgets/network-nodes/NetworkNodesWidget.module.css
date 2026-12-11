@@ -1,0 +1,138 @@
+/* ====================================== */
+/* =========Code ส่วนของ Wrapper & WAN Speed Bar =============== */
+/* ====================================== */
+.wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.speedBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.wanLabel {
+  color: var(--lofi-muted);
+}
+
+.speedMetrics {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.downBadge,
+.upBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-weight: 500;
+}
+
+.downBadge {
+  color: var(--lofi-sage);
+}
+
+.upBadge {
+  color: var(--lofi-lavender);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Canvas Box =============== */
+/* ====================================== */
+.canvasBox {
+  width: 100%;
+  height: 96px;
+  border-radius: var(--radius-lg);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  overflow: hidden;
+  padding: 0.25rem 0;
+}
+
+.trafficCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Homelab Server Node Cards =============== */
+/* ====================================== */
+.nodesRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+@media (max-width: 680px) {
+  .nodesRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nodeCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.nodeCard:hover {
+  background-color: var(--lofi-elevated);
+}
+
+.nodeLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.nodeIconSage {
+  color: var(--lofi-sage);
+  flex-shrink: 0;
+}
+
+.nodeIconAmber {
+  color: var(--lofi-amber);
+  flex-shrink: 0;
+}
+
+.nodeTitle {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--lofi-text);
+}
+
+.nodeMeta {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--lofi-muted);
+  margin-top: 0.12rem;
+}
+
+.statusOnline {
+  padding: 0.16rem 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(148, 180, 159, 0.14);
+  color: var(--lofi-sage);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  flex-shrink: 0;
+}

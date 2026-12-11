@@ -1,0 +1,168 @@
+/* ====================================== */
+/* =========Code ส่วนของ Base Widget Card & Grid Spans =============== */
+/* ====================================== */
+.widgetCard {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--lofi-card-glass);
+  border: 1px solid var(--lofi-border);
+  border-radius: var(--radius-xl);
+  padding: 1.1rem 1.2rem;
+  backdrop-filter: blur(10px);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    opacity var(--transition-fast),
+    transform var(--transition-fast);
+  grid-column: span 12;
+}
+
+@media (min-width: 768px) {
+  .colSpan3,
+  .colSpan4,
+  .colSpan5,
+  .colSpan6 {
+    grid-column: span 6;
+  }
+
+  .colSpan7,
+  .colSpan8,
+  .colSpan12 {
+    grid-column: span 12;
+  }
+}
+
+@media (min-width: 1120px) {
+  .colSpan3 {
+    grid-column: span 3;
+  }
+  .colSpan4 {
+    grid-column: span 4;
+  }
+  .colSpan5 {
+    grid-column: span 5;
+  }
+  .colSpan6 {
+    grid-column: span 6;
+  }
+  .colSpan7 {
+    grid-column: span 7;
+  }
+  .colSpan8 {
+    grid-column: span 8;
+  }
+  .colSpan12 {
+    grid-column: span 12;
+  }
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Drag, Jiggle & Hidden States =============== */
+/* ====================================== */
+.isJiggling {
+  animation: widgetJiggle 0.34s infinite ease-in-out;
+  border-style: dashed;
+}
+
+.isDragging {
+  opacity: 0.45;
+  border-color: var(--lofi-amber);
+}
+
+.isDragOver {
+  background-color: var(--lofi-drag-over);
+  border-color: var(--lofi-sage);
+  transform: scale(0.99);
+}
+
+.isHiddenCard {
+  opacity: 0.42;
+  filter: grayscale(0.6);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Header, Accent Dots & Buttons =============== */
+/* ====================================== */
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.accentDot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-pill);
+}
+
+.toneSage {
+  background-color: var(--lofi-sage);
+}
+
+.toneAmber {
+  background-color: var(--lofi-amber);
+}
+
+.toneRose {
+  background-color: var(--lofi-rose);
+}
+
+.toneLavender {
+  background-color: var(--lofi-lavender);
+}
+
+.entityName {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--lofi-muted);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.visibilityBtn,
+.dragHandle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--lofi-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.visibilityBtn:hover,
+.dragHandle:hover {
+  color: var(--lofi-text);
+  background-color: var(--lofi-elevated);
+}
+
+.dragHandle {
+  cursor: grab;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Card Body =============== */
+/* ====================================== */
+.cardBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}

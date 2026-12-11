@@ -1,0 +1,54 @@
+/* ====================================== */
+/* =========Code ส่วนของ Bento Container & Banner =============== */
+/* ====================================== */
+.bentoContainer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem 2.5rem;
+}
+
+.arrangeBanner {
+  margin-bottom: 1rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--lofi-amber);
+  background-color: rgba(229, 178, 122, 0.08);
+  color: var(--lofi-amber);
+  font-size: 0.82rem;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ 12-Column CSS Grid =============== */
+/* ====================================== */
+.bentoGrid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Initial Slot Preview =============== */
+/* ====================================== */
+.slotPreview {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 120px;
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  background-color: var(--lofi-elevated);
+  border: 1px dashed var(--lofi-border);
+}
+
+.slotTitle {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--lofi-text);
+}
+
+.slotMeta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--lofi-muted);
+}

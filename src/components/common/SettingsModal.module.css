@@ -1,0 +1,188 @@
+/* ====================================== */
+/* =========Code ส่วนของ Backdrop & Modal Container =============== */
+/* ====================================== */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(12, 10, 9, 0.72);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modalCard {
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--lofi-card);
+  border: 1px solid var(--lofi-border);
+  border-radius: var(--radius-xl);
+  padding: 1.25rem 1.4rem;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.modalTitle {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--lofi-text);
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: var(--lofi-muted);
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.closeBtn:hover {
+  color: var(--lofi-text);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Form Sections & Inputs =============== */
+/* ====================================== */
+.formBody {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sectionBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.9rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--lofi-bg);
+  border: 1px solid var(--lofi-border);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--lofi-amber);
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--lofi-text);
+  cursor: pointer;
+}
+
+.coordGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.fieldLabel {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--lofi-muted);
+}
+
+.textInput {
+  padding: 0.48rem 0.65rem;
+  border-radius: var(--radius-md);
+  background-color: var(--lofi-card);
+  border: 1px solid var(--lofi-border);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--lofi-text);
+  outline: none;
+}
+
+.textInput:focus {
+  border-color: var(--lofi-sage);
+}
+
+/* ====================================== */
+/* =========Code ส่วนของ Test Connection & Footer Buttons =============== */
+/* ====================================== */
+.testRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.2rem;
+}
+
+.testBtn {
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--lofi-elevated);
+  border: 1px solid var(--lofi-border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--lofi-text);
+  cursor: pointer;
+}
+
+.testSuccess,
+.testError {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+}
+
+.testSuccess {
+  color: var(--lofi-sage);
+}
+
+.testError {
+  color: var(--lofi-rose);
+}
+
+.footerBtns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.55rem;
+}
+
+.cancelBtn,
+.saveBtn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid var(--lofi-border);
+  color: var(--lofi-muted);
+}
+
+.saveBtn {
+  background-color: rgba(148, 180, 159, 0.2);
+  border: 1px solid rgba(148, 180, 159, 0.45);
+  color: var(--lofi-sage);
+}
